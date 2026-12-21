@@ -1,0 +1,20 @@
+{
+  "name": "kitsa-regulatory-documents",
+  "displayName": "Kitsa Regulatory Documents",
+  "version": "0.1.0",
+  "description": "Review draft clinical trial protocols, synopses and other regulatory documents for sponsor fidelity, scientific and operational soundness, internal consistency and finished language. Read-only; no Kitsa server, no sign-in.",
+  "logo": "assets/logo.svg",
+  "category": "Productivity",
+  "keywords": [
+    "regulatory",
+    "clinical-trials",
+    "protocol",
+    "medical-writing",
+    "review"
+  ],
+  "suggestedPrompts": [
+    "Review this protocol synopsis against the sponsor's brief",
+    "Check this draft protocol for inconsistencies and open items",
+    "Review this regulatory document using this template"
+  ]
+}

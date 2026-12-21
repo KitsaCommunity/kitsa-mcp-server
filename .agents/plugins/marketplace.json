@@ -15,6 +15,18 @@
         "authentication": "ON_USE"
       },
       "category": "Research"
+    },
+    {
+      "name": "kitsa-regulatory-documents",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kitsa-regulatory-documents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

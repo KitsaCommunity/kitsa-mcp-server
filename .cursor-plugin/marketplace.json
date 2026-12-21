@@ -11,6 +11,11 @@
       "name": "kitsa-site-selection",
       "source": "./plugins/kitsa-site-selection",
       "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in."
+    },
+    {
+      "name": "kitsa-regulatory-documents",
+      "source": "./plugins/kitsa-regulatory-documents",
+      "description": "Review draft clinical trial protocols, synopses and other regulatory documents for sponsor fidelity, scientific and operational soundness, internal consistency and finished language. Read-only; no Kitsa server, no sign-in."
     }
   ]
 }
