@@ -57,6 +57,10 @@ In `kitsa-site-selection`, the MCP server URL appears in three files (`mcp.json`
 
 Bump `version` in **every** `plugin.json` of the plugin, and in its entry in `.claude-plugin/marketplace.json`. Keep the numbers identical.
 
+## Support
+
+Questions, problems or security concerns: **support@kitsa.com**.
+
 ## License
 
 [MIT](LICENSE)

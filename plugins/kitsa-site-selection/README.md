@@ -22,6 +22,12 @@ Every tool is read-only and anonymous, and covers public data only. No account o
 | `site-shortlist` | Turning study criteria into a cited shortlist of candidate sites |
 | `site-due-diligence` | One site in depth: profile, trial history, evidence gaps and a feasibility questionnaire |
 
+## Example prompts
+
+- "Shortlist clinical research sites in Texas with experience in Phase 3 type 2 diabetes trials."
+- "Do due diligence on the site at https://kitsa.com/s/site-ks-29b9d179: its trial history, evidence gaps and the feasibility questions I should send it."
+- "Compare the top three sites in Boston for a Phase 2 rheumatoid arthritis study and tell me what's still unknown about each."
+
 ## Connecting the tools
 
 - **Claude Code, Codex, Cursor, Grok, Antigravity:** the Kitsa server is connected when the plugin is installed.
@@ -36,6 +42,10 @@ The server allows about 10 tool calls per minute and 250 per day for each user. 
 Your agent sends its tool arguments (search keywords, filters and site identifiers) to `mcp.kitsa.com`. Kitsa logs requests for rate limiting and usage analytics. See the [Kitsa privacy policy](https://www.kitsa.com/privacy-policy). The connection and usage guide is at <https://kitsa.com/mcp-guide.md>.
 
 Site facts come from public sources and from AI inference over historical trial records, and each one is labelled with its source. Historical experience doesn't establish a site's current capacity, recruitment or suitability for a protocol. Verify during feasibility.
+
+## Support
+
+Questions, problems or security concerns: **support@kitsa.com**.
 
 ## License
 

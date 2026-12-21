@@ -24,6 +24,10 @@ Example prompts:
 
 This plugin has no Kitsa server connection and sends nothing to Kitsa. Your agent and its model provider process the documents you review, under your own configured settings. The skill limits any public web search to general topics, and never searches with document text, sponsor names or compound codes.
 
+## Support
+
+Questions, problems or security concerns: **support@kitsa.com**.
+
 ## License
 
 [MIT](LICENSE)

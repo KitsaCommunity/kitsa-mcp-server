@@ -4,6 +4,7 @@
   "description": "Review draft clinical trial protocols, synopses and other regulatory documents for sponsor fidelity, scientific and operational soundness, internal consistency and finished language. Read-only; no Kitsa server, no sign-in.",
   "author": {
     "name": "Kitsa",
+    "email": "support@kitsa.com",
     "url": "https://www.kitsa.com"
   },
   "homepage": "https://www.kitsa.com",
