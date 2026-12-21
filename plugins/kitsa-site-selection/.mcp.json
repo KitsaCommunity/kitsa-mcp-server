@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kitsa": {
+      "type": "http",
+      "url": "https://mcp.kitsa.com/mcp"
+    }
+  }
+}

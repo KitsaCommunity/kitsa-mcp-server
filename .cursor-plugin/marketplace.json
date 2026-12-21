@@ -1,0 +1,16 @@
+{
+  "name": "kitsa",
+  "owner": {
+    "name": "Kitsa"
+  },
+  "metadata": {
+    "description": "Kitsa plugins for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "kitsa-site-selection",
+      "source": "./plugins/kitsa-site-selection",
+      "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "kitsa",
+  "interface": {
+    "displayName": "Kitsa"
+  },
+  "plugins": [
+    {
+      "name": "kitsa-site-selection",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kitsa-site-selection"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research"
+    }
+  ]
+}

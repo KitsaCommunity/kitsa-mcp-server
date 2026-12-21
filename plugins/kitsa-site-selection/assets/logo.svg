@@ -1,0 +1,8 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(80 80) scale(0.9) translate(-81 -79.9)">
+    <path d="M81 49L1 95.5L1 158L81 111Z" fill="#3A80C5"/>
+    <path d="M81 49L161 95.4L161 158L81 111Z" fill="#58A787"/>
+    <path d="M81 111L161 64.4L161 1.8L81 49Z" fill="#58A787" opacity="0.72"/>
+    <path d="M81 111L1 64.5L1 1.9L81 49Z" fill="#3A80C5" opacity="0.72"/>
+  </g>
+</svg>

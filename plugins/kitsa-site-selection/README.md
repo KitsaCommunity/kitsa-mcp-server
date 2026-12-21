@@ -1,0 +1,42 @@
+# Kitsa Site Selection
+
+Find, research and compare clinical trial sites for site selection and feasibility research, using Kitsa's public clinical research site directory.
+
+## What it includes
+
+**Tools.** The plugin connects your agent to Kitsa's public MCP server at **`https://mcp.kitsa.com/mcp`**. It has no other network destination.
+
+| Tool | What it does |
+|---|---|
+| `search_clinical_research_sites` | Finds sites by keywords and filters (location, condition, therapeutic area, phase, population, modality) |
+| `get_clinical_research_site` | Returns a site's public profile, with the source of every fact |
+| `list_site_trials` | Returns a site's ClinicalTrials.gov trial history, one page at a time |
+| `compare_clinical_research_sites` | Returns 2–5 site profiles side by side |
+
+Every tool is read-only and anonymous, and covers public data only. No account or API key is needed.
+
+**Skills.**
+
+| Skill | Use it for |
+|---|---|
+| `site-shortlist` | Turning study criteria into a cited shortlist of candidate sites |
+| `site-due-diligence` | One site in depth: profile, trial history, evidence gaps and a feasibility questionnaire |
+
+## Connecting the tools
+
+- **Claude Code, Codex, Cursor, Grok, Antigravity:** the Kitsa server is connected when the plugin is installed.
+- **Claude.ai and Cowork:** after installing, open the plugin's page and connect **Kitsa** under **Connectors**. Until you do, the skills load but the tools don't.
+
+## Limits
+
+The server allows about 10 tool calls per minute and 250 per day for each user. The skills are written to stay within these limits.
+
+## Data and privacy
+
+Your agent sends its tool arguments (search keywords, filters and site identifiers) to `mcp.kitsa.com`. Kitsa logs requests for rate limiting and usage analytics. See the [Kitsa privacy policy](https://www.kitsa.com/privacy-policy). The connection and usage guide is at <https://kitsa.com/mcp-guide.md>.
+
+Site facts come from public sources and from AI inference over historical trial records, and each one is labelled with its source. Historical experience doesn't establish a site's current capacity, recruitment or suitability for a protocol. Verify during feasibility.
+
+## License
+
+MIT

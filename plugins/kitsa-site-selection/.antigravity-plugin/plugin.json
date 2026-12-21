@@ -1,0 +1,14 @@
+{
+  "name": "kitsa-site-selection",
+  "displayName": "Kitsa Site Selection",
+  "version": "0.1.0",
+  "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in.",
+  "logo": "assets/logo.svg",
+  "category": "Research",
+  "keywords": ["clinical-trials", "site-selection", "feasibility", "clinical-research", "mcp"],
+  "suggestedPrompts": [
+    "Shortlist sites in Texas with Phase 3 type 2 diabetes experience",
+    "Compare these clinical research sites for an oncology Phase 2 study",
+    "Run due diligence on a named clinical research site and draft feasibility questions"
+  ]
+}
