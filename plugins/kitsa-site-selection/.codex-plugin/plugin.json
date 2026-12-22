@@ -8,7 +8,7 @@
     "url": "https://www.kitsa.com"
   },
   "homepage": "https://kitsa.com/mcp-guide.md",
-  "repository": "https://github.com/kitsapublic/kitsa-mcp-server",
+  "repository": "https://github.com/KitsaCommunity/kitsa-mcp-server",
   "license": "MIT",
   "keywords": [
     "kitsa",

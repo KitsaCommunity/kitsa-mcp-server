@@ -1,11 +1,11 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.kitsapublic/kitsa-mcp-server",
+  "name": "io.github.kitsacommunity/kitsa-mcp-server",
   "title": "Kitsa",
   "description": "Search and compare clinical trial sites from Kitsa's public site directory.",
   "version": "0.1.0",
   "repository": {
-    "url": "https://github.com/kitsapublic/kitsa-mcp-server",
+    "url": "https://github.com/KitsaCommunity/kitsa-mcp-server",
     "source": "github"
   },
   "remotes": [

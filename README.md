@@ -139,7 +139,7 @@ The marketplace name is **`kitsa`**, so each plugin installs as `<plugin>@kitsa`
 <summary><b>Claude Code</b></summary>
 
 ```bash
-claude plugin marketplace add kitsapublic/kitsa-mcp-server
+claude plugin marketplace add KitsaCommunity/kitsa-mcp-server
 claude plugin install kitsa-site-selection@kitsa
 claude plugin install kitsa-regulatory-documents@kitsa
 ```
@@ -150,7 +150,7 @@ claude plugin install kitsa-regulatory-documents@kitsa
 <summary><b>OpenAI Codex</b></summary>
 
 ```bash
-codex plugin marketplace add kitsapublic/kitsa-mcp-server
+codex plugin marketplace add KitsaCommunity/kitsa-mcp-server
 codex plugin add kitsa-site-selection@kitsa
 codex plugin add kitsa-regulatory-documents@kitsa
 ```
