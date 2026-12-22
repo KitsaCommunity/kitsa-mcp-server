@@ -12,6 +12,8 @@
   "repository": "https://github.com/kitsapublic/kitsa-mcp-server",
   "license": "MIT",
   "keywords": [
+    "kitsa",
+    "kitsa-site-selection",
     "clinical-trials",
     "site-selection",
     "feasibility",

@@ -11,6 +11,8 @@
   "repository": "https://github.com/kitsapublic/kitsa-mcp-server",
   "license": "MIT",
   "keywords": [
+    "kitsa",
+    "kitsa-regulatory",
     "regulatory",
     "clinical-trials",
     "protocol",
@@ -20,7 +22,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Kitsa Regulatory Documents",
-    "shortDescription": "Review clinical protocols and regulatory drafts",
+    "shortDescription": "Review protocol drafts",
     "longDescription": "Review a draft protocol, protocol synopsis or other regulatory document, optionally against the sponsor's brief or a template. Four separate checks: sponsor fidelity, scientific and operational soundness, internal consistency and finished language. Read-only.",
     "developerName": "Kitsa",
     "category": "Productivity",
@@ -32,6 +34,9 @@
     "defaultPrompt": [
       "Review this protocol synopsis against the sponsor's brief.",
       "Check this draft protocol for inconsistencies and open items."
-    ]
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "brandColor": "#16365A"
   }
 }

@@ -11,6 +11,8 @@
   "repository": "https://github.com/kitsapublic/kitsa-mcp-server",
   "license": "MIT",
   "keywords": [
+    "kitsa",
+    "kitsa-site-selection",
     "clinical-trials",
     "site-selection",
     "feasibility",
@@ -21,10 +23,10 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Kitsa Site Selection",
-    "shortDescription": "Find and compare clinical trial sites",
+    "shortDescription": "Find clinical trial sites",
     "longDescription": "Search Kitsa's public clinical research site directory, read cited site profiles and registry trial history, and compare candidate sites for site selection and feasibility research. Read-only and anonymous.",
     "developerName": "Kitsa",
-    "category": "Research",
+    "category": "Education & Research",
     "capabilities": [
       "Read"
     ],
@@ -33,6 +35,11 @@
     "defaultPrompt": [
       "Shortlist sites in Texas with Phase 3 type 2 diabetes experience.",
       "Run due diligence on a named clinical research site."
-    ]
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/logo.svg",
+    "brandColor": "#16365A",
+    "supportURL": "https://www.kitsa.com/contact",
+    "termsOfServiceURL": "https://kitsa.com/terms-and-conditions"
   }
 }

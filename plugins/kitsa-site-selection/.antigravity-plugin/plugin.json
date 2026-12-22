@@ -2,10 +2,25 @@
   "name": "kitsa-site-selection",
   "displayName": "Kitsa Site Selection",
   "version": "0.1.0",
-  "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in.",
+  "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public site directory. Read-only, no sign-in.",
+  "author": {
+    "name": "Kitsa",
+    "email": "support@kitsa.com",
+    "url": "https://www.kitsa.com"
+  },
+  "homepage": "https://kitsa.com/mcp-guide.md",
+  "repository": "https://github.com/kitsapublic/kitsa-mcp-server",
+  "license": "MIT",
   "logo": "assets/logo.svg",
-  "category": "Research",
-  "keywords": ["clinical-trials", "site-selection", "feasibility", "clinical-research", "mcp"],
+  "keywords": [
+    "kitsa",
+    "kitsa-site-selection",
+    "clinical-trials",
+    "site-selection",
+    "feasibility",
+    "clinical-research",
+    "mcp"
+  ],
   "suggestedPrompts": [
     "Shortlist sites in Texas with Phase 3 type 2 diabetes experience",
     "Compare these clinical research sites for an oncology Phase 2 study",

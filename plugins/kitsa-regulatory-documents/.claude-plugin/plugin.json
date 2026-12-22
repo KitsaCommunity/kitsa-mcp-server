@@ -11,6 +11,8 @@
   "repository": "https://github.com/kitsapublic/kitsa-mcp-server",
   "license": "MIT",
   "keywords": [
+    "kitsa",
+    "kitsa-regulatory",
     "regulatory",
     "clinical-trials",
     "protocol",

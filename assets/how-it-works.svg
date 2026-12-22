@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="How it works: your AI agent calls the Kitsa MCP server at mcp.kitsa.com/mcp, which reads Kitsa's public clinical research site directory">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#3A80C5"/>
+    </marker>
+    <marker id="arrowg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#58A787"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="360" rx="24" fill="#F5F8FC" stroke="#DCE5F0"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+
+    <!-- Box 1: agent -->
+    <rect x="40" y="70" width="320" height="220" rx="18" fill="#FFFFFF" stroke="#3A80C5" stroke-width="2"/>
+    <text x="200" y="120" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2" fill="#3A80C5">YOU ASK</text>
+    <text x="200" y="160" text-anchor="middle" font-size="28" font-weight="700" fill="#16365A">Your AI agent</text>
+    <text x="200" y="200" text-anchor="middle" font-size="18" fill="#4B5563">Claude · Cursor · Codex</text>
+    <text x="200" y="226" text-anchor="middle" font-size="18" fill="#4B5563">VS Code · Gemini · Grok</text>
+    <text x="200" y="262" text-anchor="middle" font-size="16" font-style="italic" fill="#6B7280">"Shortlist Phase 3 diabetes sites in Texas"</text>
+
+    <!-- Box 2: server -->
+    <rect x="480" y="50" width="320" height="260" rx="18" fill="#16365A"/>
+    <g transform="translate(616 72) scale(0.3)">
+      <path d="M81 49L1 95.5L1 158L81 111Z" fill="#3A80C5"/>
+      <path d="M81 49L161 95.4L161 158L81 111Z" fill="#58A787"/>
+      <path d="M81 111L161 64.4L161 1.8L81 49Z" fill="#58A787" opacity="0.72"/>
+      <path d="M81 111L1 64.5L1 1.9L81 49Z" fill="#3A80C5" opacity="0.72"/>
+    </g>
+    <text x="640" y="150" text-anchor="middle" font-size="28" font-weight="700" fill="#FFFFFF">Kitsa MCP server</text>
+    <text x="640" y="180" text-anchor="middle" font-size="17" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#9FD3BD">mcp.kitsa.com/mcp</text>
+    <g font-size="15" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#D6E2F0">
+      <text x="512" y="218">search_clinical_research_sites</text>
+      <text x="512" y="242">get_clinical_research_site</text>
+      <text x="512" y="266">list_site_trials</text>
+      <text x="512" y="290">compare_clinical_research_sites</text>
+    </g>
+
+    <!-- Box 3: directory -->
+    <rect x="920" y="70" width="320" height="220" rx="18" fill="#FFFFFF" stroke="#58A787" stroke-width="2"/>
+    <text x="1080" y="120" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2" fill="#58A787">IT READS</text>
+    <text x="1080" y="160" text-anchor="middle" font-size="28" font-weight="700" fill="#16365A">Site directory</text>
+    <text x="1080" y="200" text-anchor="middle" font-size="18" fill="#4B5563">Public site profiles</text>
+    <text x="1080" y="226" text-anchor="middle" font-size="18" fill="#4B5563">ClinicalTrials.gov history</text>
+    <text x="1080" y="262" text-anchor="middle" font-size="16" fill="#6B7280">Every fact labelled with its source</text>
+
+    <!-- Arrows -->
+    <line x1="366" y1="160" x2="472" y2="160" stroke="#3A80C5" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="420" y="146" text-anchor="middle" font-size="14" fill="#3A80C5">tool call</text>
+    <line x1="472" y1="210" x2="366" y2="210" stroke="#58A787" stroke-width="3" marker-end="url(#arrowg)"/>
+    <text x="420" y="236" text-anchor="middle" font-size="14" fill="#58A787">cited answer</text>
+    <line x1="806" y1="180" x2="912" y2="180" stroke="#3A80C5" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="860" y="166" text-anchor="middle" font-size="14" fill="#3A80C5">read-only</text>
+
+    <text x="640" y="340" text-anchor="middle" font-size="15" fill="#6B7280">Anonymous · No API key · About 10 calls/minute and 250/day per user</text>
+  </g>
+</svg>
