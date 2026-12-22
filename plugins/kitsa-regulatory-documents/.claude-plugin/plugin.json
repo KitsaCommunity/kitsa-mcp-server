@@ -19,5 +19,6 @@
     "medical-writing",
     "review"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "privacyPolicyUrl": "https://kitsa.com/privacy-policy"
 }
