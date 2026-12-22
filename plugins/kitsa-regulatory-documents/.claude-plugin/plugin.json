@@ -20,5 +20,9 @@
     "review"
   ],
   "skills": "./skills/",
-  "privacyPolicyUrl": "https://kitsa.com/privacy-policy"
+  "privacyPolicyUrl": "https://kitsa.com/privacy-policy",
+  "termsOfServiceUrl": "https://kitsa.com/terms-and-conditions",
+  "supportUrl": "https://kitsa.com/contact",
+  "documentationUrl": "https://github.com/KitsaCommunity/kitsa-mcp-server/blob/main/plugins/kitsa-regulatory-documents/README.md",
+  "icon": "./assets/logo.svg"
 }

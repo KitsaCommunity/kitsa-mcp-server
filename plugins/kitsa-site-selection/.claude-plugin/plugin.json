@@ -21,5 +21,9 @@
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
-  "privacyPolicyUrl": "https://kitsa.com/privacy-policy"
+  "privacyPolicyUrl": "https://kitsa.com/privacy-policy",
+  "termsOfServiceUrl": "https://kitsa.com/terms-and-conditions",
+  "supportUrl": "https://kitsa.com/contact",
+  "documentationUrl": "https://kitsa.com/mcp-guide.md",
+  "icon": "./assets/logo.svg"
 }

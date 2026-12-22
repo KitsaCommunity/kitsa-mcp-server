@@ -37,6 +37,8 @@
     ],
     "logo": "./assets/logo.svg",
     "composerIcon": "./assets/logo.svg",
-    "brandColor": "#16365A"
+    "brandColor": "#16365A",
+    "supportURL": "https://www.kitsa.com/contact",
+    "termsOfServiceURL": "https://kitsa.com/terms-and-conditions"
   }
 }
