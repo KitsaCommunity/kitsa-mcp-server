@@ -30,7 +30,7 @@ Every tool is read-only and anonymous, and covers public data only. No account o
 
 ## Connecting the tools
 
-- **Claude Code, Codex, Cursor, Grok, Antigravity:** the Kitsa server is connected when the plugin is installed.
+- **Claude Code, Codex, Copilot CLI, Grok Build (desktop app, formerly Cursor, and CLI), Antigravity:** the Kitsa server is connected when the plugin is installed.
 - **Claude.ai and Cowork:** after installing, open the plugin's page and connect **Kitsa** under **Connectors**. Until you do, the skills load but the tools don't.
 
 ## Limits

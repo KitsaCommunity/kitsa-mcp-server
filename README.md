@@ -77,7 +77,16 @@ Run **MCP: Add Server** from the Command Palette, choose **HTTP**, paste the URL
 </details>
 
 <details>
-<summary><b>Cursor</b></summary>
+<summary><b>GitHub Copilot CLI</b></summary>
+
+```bash
+copilot mcp add --transport http kitsa https://mcp.kitsa.com/mcp
+```
+
+</details>
+
+<details>
+<summary><b>Grok Build desktop app (formerly Cursor)</b></summary>
 
 Add this to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
 
@@ -89,6 +98,15 @@ Add this to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one proje
     }
   }
 }
+```
+
+</details>
+
+<details>
+<summary><b>Grok Build CLI</b></summary>
+
+```bash
+grok mcp add --transport http kitsa https://mcp.kitsa.com/mcp
 ```
 
 </details>
@@ -165,6 +183,46 @@ Clone this repository, run **Chat: Install Plugin from Source**, and select a pl
 </details>
 
 <details>
+<summary><b>GitHub Copilot CLI</b></summary>
+
+```bash
+copilot plugin marketplace add KitsaCommunity/kitsa-mcp-server
+copilot plugin install kitsa-site-selection@kitsa
+copilot plugin install kitsa-regulatory-documents@kitsa
+```
+
+</details>
+
+<details>
+<summary><b>Grok Build desktop app (formerly Cursor)</b></summary>
+
+Clone this repository, then copy the plugins into the app's local plugin folder:
+
+```bash
+mkdir -p ~/.cursor/plugins/local
+cp -R plugins/kitsa-site-selection plugins/kitsa-regulatory-documents ~/.cursor/plugins/local/
+```
+
+Restart the app, or run **Developer: Reload Window**. The plugins then appear under **Customize**. On Enterprise plans, an admin may need to allow local plugin imports first.
+
+On Teams and Enterprise plans, an admin can instead import `https://github.com/KitsaCommunity/kitsa-mcp-server` as a team marketplace under **Dashboard → Plugins & MCPs**.
+
+</details>
+
+<details>
+<summary><b>Grok Build CLI</b></summary>
+
+```bash
+grok plugin marketplace add https://github.com/KitsaCommunity/kitsa-mcp-server
+grok plugin install kitsa-site-selection --trust
+grok plugin install kitsa-regulatory-documents --trust
+```
+
+`--trust` confirms that you trust the plugin's source. Run `grok plugin list` to check that both are enabled.
+
+</details>
+
+<details>
 <summary><b>Google Antigravity</b></summary>
 
 Clone this repository, then:
@@ -205,7 +263,7 @@ Each plugin folder holds one shared `skills/` folder plus a small manifest for e
 | `plugin.json`, `mcp.json` | Agent Plugins standard (VS Code/Copilot, Kiro, Codex) |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude Code |
 | `.codex-plugin/plugin.json` | OpenAI Codex |
-| `.cursor-plugin/plugin.json` | Cursor and the Grok Build editor |
+| `.cursor-plugin/plugin.json` | Grok Build desktop app (formerly Cursor) |
 | `.grok-plugin/plugin.json` | Grok Build CLI |
 | `.antigravity-plugin/plugin.json`, `mcp_config.json` | Google Antigravity |
 
