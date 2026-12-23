@@ -1,13 +1,13 @@
 {
   "name": "kitsa-site-selection",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in.",
   "author": {
     "name": "Kitsa",
-    "email": "support@kitsa.com",
+    "email": "contact@kitsa.com",
     "url": "https://www.kitsa.com"
   },
-  "homepage": "https://kitsa.com/mcp-guide.md",
+  "homepage": "https://kitsa.com/mcp",
   "repository": "https://github.com/KitsaCommunity/kitsa-mcp-server",
   "license": "MIT",
   "keywords": [
@@ -24,6 +24,6 @@
   "privacyPolicyUrl": "https://kitsa.com/privacy-policy",
   "termsOfServiceUrl": "https://kitsa.com/terms-and-conditions",
   "supportUrl": "https://kitsa.com/contact",
-  "documentationUrl": "https://kitsa.com/mcp-guide.md",
+  "documentationUrl": "https://kitsa.com/mcp#setup",
   "icon": "./assets/logo.svg"
 }

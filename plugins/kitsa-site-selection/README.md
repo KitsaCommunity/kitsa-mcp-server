@@ -39,13 +39,13 @@ The server allows about 10 tool calls per minute and 250 per day for each user. 
 
 ## Data and privacy
 
-Your agent sends its tool arguments (search keywords, filters and site identifiers) to `mcp.kitsa.com`. Kitsa logs requests for rate limiting and usage analytics. See the [Kitsa privacy policy](https://www.kitsa.com/privacy-policy). The connection and usage guide is at <https://kitsa.com/mcp-guide.md>.
+Your agent sends its tool arguments (search keywords, filters and site identifiers) to `mcp.kitsa.com`. Kitsa logs requests for rate limiting and usage analytics. See the [Kitsa privacy policy](https://www.kitsa.com/privacy-policy). See the [Kitsa MCP setup guide](https://kitsa.com/mcp#setup) for connection instructions and example prompts.
 
 Site facts come from public sources and from AI inference over historical trial records, and each one is labelled with its source. Historical experience doesn't establish a site's current capacity, recruitment or suitability for a protocol. Verify during feasibility.
 
 ## Support
 
-Questions, problems or security concerns: **support@kitsa.com**.
+For questions or security concerns, email [contact@kitsa.com](mailto:contact@kitsa.com).
 
 ## License
 

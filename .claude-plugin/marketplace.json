@@ -10,7 +10,7 @@
       "name": "kitsa-site-selection",
       "source": "./plugins/kitsa-site-selection",
       "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "research"
     },
     {

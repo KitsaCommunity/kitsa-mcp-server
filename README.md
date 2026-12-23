@@ -38,6 +38,8 @@ This repository explains how to connect the server to your agent, and ships opti
 
 ## Connect the server
 
+[Choose your assistant and copy the server URL](https://kitsa.com/mcp#setup) from the Kitsa MCP page.
+
 Each client sets up remote MCP servers a little differently. Use the steps for yours. If your agent supports plugins, you can [install a plugin](#plugins) instead, which connects the server and adds the skills in one step.
 
 <details open>
@@ -249,7 +251,7 @@ Site facts come from public sources and from AI inference over historical trial 
 
 ## Support
 
-Questions, problems or security concerns: **support@kitsa.com**. The machine-readable connection guide is at <https://kitsa.com/mcp-guide.md>.
+For questions or security concerns, email [contact@kitsa.com](mailto:contact@kitsa.com). The machine-readable connection guide is at <https://kitsa.com/mcp-guide.md>.
 
 ## For maintainers
 
