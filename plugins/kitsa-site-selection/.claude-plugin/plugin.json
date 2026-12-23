@@ -1,6 +1,6 @@
 {
   "name": "kitsa-site-selection",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public clinical research site directory. Read-only, no sign-in.",
   "author": {
     "name": "Kitsa",
@@ -20,7 +20,6 @@
     "mcp"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
   "privacyPolicyUrl": "https://kitsa.com/privacy-policy",
   "termsOfServiceUrl": "https://kitsa.com/terms-and-conditions",
   "supportUrl": "https://kitsa.com/contact",

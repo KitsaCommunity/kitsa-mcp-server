@@ -30,8 +30,8 @@ Every tool is read-only and anonymous, and covers public data only. No account o
 
 ## Connecting the tools
 
-- **Claude Code, Codex, Copilot CLI, Grok Build (desktop app, formerly Cursor, and CLI), Antigravity:** the Kitsa server is connected when the plugin is installed.
-- **Claude.ai and Cowork:** after installing, open the plugin's page and connect **Kitsa** under **Connectors**. Until you do, the skills load but the tools don't.
+- **Claude Code, Codex, Copilot CLI, Grok Build (desktop app, formerly Cursor, and CLI), Antigravity** discover the Kitsa server through the plugin's configuration.
+- **Claude.ai and Cowork** require a separate connection to **Kitsa** under **Connectors** on the plugin's page. Until you connect, the skills load but the tools don't.
 
 ## Limits
 
@@ -39,7 +39,9 @@ The server allows about 10 tool calls per minute and 250 per day for each user. 
 
 ## Data and privacy
 
-Your agent sends its tool arguments (search keywords, filters and site identifiers) to `mcp.kitsa.com`. Kitsa logs requests for rate limiting and usage analytics. See the [Kitsa privacy policy](https://www.kitsa.com/privacy-policy). See the [Kitsa MCP setup guide](https://kitsa.com/mcp#setup) for connection instructions and example prompts.
+This plugin is intended for adult clinical research professionals. Keep personal and patient information out of requests.
+
+Your agent sends search terms, filters and site identifiers to `mcp.kitsa.com`. Kitsa retains request records, including search terms and filters, for up to six months. See the [Kitsa privacy policy](https://kitsa.com/privacy-policy) for details and the [Kitsa MCP setup guide](https://kitsa.com/mcp#setup) for connection instructions and example prompts.
 
 Site facts come from public sources and from AI inference over historical trial records, and each one is labelled with its source. Historical experience doesn't establish a site's current capacity, recruitment or suitability for a protocol. Verify during feasibility.
 

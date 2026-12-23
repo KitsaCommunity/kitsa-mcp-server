@@ -1,7 +1,7 @@
 {
   "name": "kitsa-site-selection",
   "displayName": "Kitsa Site Selection",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find, research and compare clinical trial sites for site selection and feasibility, using Kitsa's public site directory. Read-only, no sign-in.",
   "author": {
     "name": "Kitsa",
